@@ -1,0 +1,32 @@
+Session: abcd  started 2026-06-22 15:34:56
+---------------------------------------------
+[15:36:04]  Movement #1    OBJECT: extra person  (count 2)
+[15:36:09]  Movement #2    OBJECT: extra person  (count 2)
+[15:36:24]  Movement #3    RIGHT  (1.5s)
+[15:36:52]  Movement #4    OBJECT: extra person  (count 2)
+[15:36:57]  Movement #5    RIGHT  (1.6s)
+[15:37:01]  Movement #6    RIGHT  (1.5s)
+[15:37:07]  Movement #7    RIGHT  (1.5s)
+[15:37:11]  Movement #8    OBJECT: extra person  (count 2)
+[15:37:40]  Movement #9    OBJECT: extra person  (count 2)
+[15:37:51]  Movement #10   OBJECT: cell phone  (conf 0.45)
+[15:37:53]  Movement #11   RIGHT  (1.5s)
+[15:38:06]  Movement #12   LEFT  (1.5s)
+[15:38:16]  Movement #13   LEFT  (1.7s)
+[15:38:24]  Movement #14   OBJECT: extra person  (count 2)
+[15:38:24]  Movement #15   LEFT  (1.5s)
+[15:38:34]  Movement #16   OBJECT: extra person  (count 2)
+[15:38:35]  Movement #17   LEFT  (2.0s)
+[15:39:10]  Movement #18   OBJECT: extra person  (count 2)
+[15:39:31]  Movement #19   OBJECT: extra person  (count 2)
+[15:39:37]  Movement #20   LEFT  (2.0s)
+[15:39:47]  Movement #21   LEFT  (1.5s)
+[15:40:11]  Movement #22   OBJECT: extra person  (count 2)
+[15:40:25]  Movement #23   OBJECT: cell phone  (conf 0.41)
+[15:40:26]  Movement #24   OBJECT: extra person  (count 2)
+[15:40:32]  Movement #25   RIGHT  (1.5s)
+[15:40:37]  Movement #26   RIGHT  (1.7s)
+[15:40:43]  Movement #27   RIGHT  (1.8s)
+---------------------------------------------
+Session ended 2026-06-22 15:40:58
+Total movements: 27

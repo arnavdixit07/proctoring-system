@@ -1,0 +1,13 @@
+Session: abcd  started 2026-06-22 14:02:52
+---------------------------------------------
+[14:03:24]  Movement #1    RIGHT  (1.5s)
+[14:03:35]  Movement #2    OBJECT: cell phone  (conf 0.75)
+[14:03:39]  Movement #3    RIGHT  (2.0s)
+[14:03:41]  Movement #4    OBJECT: cell phone  (conf 0.68)
+[14:03:47]  Movement #5    OBJECT: cell phone  (conf 0.64)
+[14:03:51]  Movement #6    OBJECT: cell phone  (conf 0.61)
+[14:07:50]  Movement #7    LEFT  (2.0s)
+[14:08:50]  Movement #8    RIGHT  (2.0s)
+---------------------------------------------
+Session ended 2026-06-22 14:09:36
+Total movements: 8

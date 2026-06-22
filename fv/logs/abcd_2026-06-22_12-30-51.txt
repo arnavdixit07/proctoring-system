@@ -1,0 +1,9 @@
+Session: abcd  started 2026-06-22 12:30:51
+---------------------------------------------
+[12:31:30]  Movement #1    RIGHT  (1.5s)
+[12:31:34]  Movement #2    RIGHT  (1.5s)
+[12:31:47]  Movement #3    RIGHT  (2.0s)
+[12:31:52]  Movement #4    RIGHT  (1.5s)
+---------------------------------------------
+Session ended 2026-06-22 12:31:59
+Total movements: 4

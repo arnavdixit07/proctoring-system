@@ -1,0 +1,8 @@
+Session: abcd  started 2026-06-22 13:04:18
+---------------------------------------------
+[13:04:53]  Movement #1    RIGHT  (1.5s)
+[13:05:00]  Movement #2    EXTRA PERSON DETECTED
+[13:05:00]  Movement #3    PHONE DETECTED
+---------------------------------------------
+Session ended 2026-06-22 13:05:08
+Total movements: 3
